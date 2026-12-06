@@ -1,0 +1,6 @@
+# Original full-size photos/videos stay out of the repo (privacy: EXIF/GPS, size).
+photos-originals/
+.DS_Store
+node_modules/
+docs/internal/
+__pycache__/
