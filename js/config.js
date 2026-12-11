@@ -5,7 +5,7 @@ window.RSC_CONFIG = {
   // 1) Paste your Web3Forms access key between the quotes (free at web3forms.com).
   //    The key is designed to be public; it hides your email address.
   //    Leave empty and the form shows a friendly "not active yet" message.
-  web3formsAccessKey: "",
+  web3formsAccessKey: "6d26ec1c-2c16-4eab-9df7-43f06ca2d506",
 
   // 2) Spam protection. A hidden honeypot is always on.
   //    Set to true after enabling hCaptcha in your Web3Forms dashboard (free plan).
@@ -22,5 +22,5 @@ window.RSC_CONFIG = {
   endpoint: "https://api.web3forms.com/submit",
 
   // Email subject line you'll see for each inquiry.
-  subject: "New quote request from the Rhody Stone Care website"
+  subject: "New quote request – Rhody Stone Care"
 };
