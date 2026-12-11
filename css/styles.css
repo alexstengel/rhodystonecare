@@ -125,7 +125,8 @@ html.menu-open{overflow:hidden}
 
 /* gallery */
 .projects{display:grid;gap:var(--s6)}
-.quote-photos-note{margin-bottom:0}
+.quote-photos-note{margin:var(--s4) 0 0;padding:var(--s4);background:var(--peach-200);border-left:4px solid var(--accent);border-radius:var(--radius);color:var(--navy-800)!important;font-size:var(--fs-sm)}
+.quote-photos-note a{font-weight:600;overflow-wrap:anywhere}
 .project-text h3{margin:0 0 var(--s2)}
 .project{display:flex;flex-direction:column;gap:var(--s4)}
 .project--featured{max-width:800px;margin:0 auto}

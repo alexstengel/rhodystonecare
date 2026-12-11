@@ -176,7 +176,7 @@
     }
 
     if (!cfg.web3formsAccessKey && cfg.endpoint === "https://api.web3forms.com/submit") {
-      showStatus("info", "Thanks for your interest. Online requests aren't active just yet. Please check back soon.", true);
+      showStatus("info", "Thanks for your interest. This form isn't active just yet, so nothing was sent. In the meantime, please email the cemetery name and town, plus photos of the stone if you have them, to <a href=\"mailto:hello@rhodystonecare.com\">hello@rhodystonecare.com</a>.", true);
       if (window.console) console.info("[Rhody Stone Care] Form not connected: add web3formsAccessKey in js/config.js.");
       return;
     }
